@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr A K Sinha Memorial Kanchan Dental Clinic | Khazanchi Road, Patna</title>
+  <meta name="description" content="5.0★ rated dental & orthodontic clinic on Khazanchi Road, Patna led by Dr. Abhishek Sinha (HOD PMCH) with 21+ years of experience. Affordable RCT, braces, implants & cosmetic dentistry." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            porcelain: '#FAF9F6',
+            tealbrand: {
+              DEFAULT: '#0F5C5C',
+              dark: '#093E3E',
+              light: '#167A7A',
+            },
+            sage: '#E6F0EE',
+            champagne: '#C8A96A',
+            charcoal: '#1E293B',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Inter"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle tactile noise grain texture */
+    .bg-grain {
+      position: relative;
+    }
+    .bg-grain::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      z-index: 0;
+    }
+
+    /* Soft architectural dot grid texture */
+    .bg-dot-pattern {
+      background-image: radial-gradient(#0F5C5C 0.75px, transparent 0.75px);
+      background-size: 20px 20px;
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* WhatsApp gentle pulse ring */
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.65; }
+      70% { transform: scale(1.18); opacity: 0; }
+      100% { transform: scale(1.18); opacity: 0; }
+    }
+    .wa-pulse::after {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: inherit;
+      border: 2px solid #22c55e;
+      animation: pulseRing 2.2s infinite;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="bg-porcelain text-charcoal font-body antialiased selection:bg-tealbrand selection:text-white pb-20 md:pb-0">
+
+  <!-- Top Trust & Info Bar -->
+  <div class="bg-tealbrand-dark text-white text-xs sm:text-sm py-2 px-4 relative z-40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-flex items-center gap-1 text-champagne font-semibold">
+          <span>5.0</span>
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <span>(147 Google Reviews)</span>
+        </span>
+        <span class="hidden sm:inline text-white/40">•</span>
+        <span class="hidden sm:inline text-teal-100">Led by Dr. Abhishek Sinha (HOD PMCH) • 21+ Yrs Experience</span>
+      </div>
+      <div class="flex items-center gap-3 text-teal-100">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Khazanchi Rd, Lalbagh, Patna
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Frosted Glass Navbar -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-white/85 border-b border-tealbrand/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo & Name -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-tealbrand text-white flex items-center justify-center shadow-md shadow-tealbrand/20 group-hover:scale-105 transition-transform shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5c-2.2 0-3.8-1-5.5-1-2.3 0-3.8 1.9-3.5 4.6.3 2.7 1.4 5.2 2.2 8.7.5 2.1 1.6 3.7 2.8 3.7 1.1 0 1.6-1.4 2.2-3.4.4-1.3 1.1-2.1 1.8-2.1s1.4.8 1.8 2.1c.6 2 1.1 3.4 2.2 3.4 1.2 0 2.3-1.6 2.8-3.7.8-3.5 1.9-6 2.2-8.7.3-2.7-1.2-4.6-3.5-4.6-1.7 0-3.3 1-5.5 1z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-heading font-bold text-base sm:text-lg leading-tight text-tealbrand-dark">
+            Dr A K Sinha Memorial
+          </span>
+          <span class="block text-xs sm:text-sm font-medium text-slate-600">
+            Kanchan Dental Clinic <span class="font-hindi text-tealbrand font-semibold ml-1">• डॉ ए के सिन्हा</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#doctor" class="hover:text-tealbrand transition-colors">About Doctor</a>
+        <a href="#treatments" class="hover:text-tealbrand transition-colors">Treatments</a>
+        <a href="#gallery" class="hover:text-tealbrand transition-colors">Clinic & Care</a>
+        <a href="#reviews" class="hover:text-tealbrand transition-colors">Reviews</a>
+        <a href="#hours-location" class="hover:text-tealbrand transition-colors">Location</a>
+      </nav>
+
+      <!-- Action Buttons (Call & WhatsApp) -->
+      <div class="flex items-center gap-2.5">
+        <a href="tel:+919431323702" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-tealbrand/25 bg-white hover:bg-sage text-tealbrand font-semibold text-sm transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>094313 23702</span>
+        </a>
+        <a href="https://wa.me/919431323702?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Dr%20A%20K%20Sinha%20Memorial%20Kanchan%20Dental%20Clinic." target="_blank" rel="noopener" class="relative wa-pulse inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md shadow-emerald-600/20 transition-all">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Modern Dental Clinic Photography -->
+  <section class="bg-grain relative overflow-hidden pt-10 pb-16 lg:pt-14 lg:pb-24">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-sage rounded-full blur-3xl opacity-70 -translate-y-1/3 translate-x-1/4 pointer-events-none"></div>
+    <div class="absolute bottom-6 left-6 w-48 h-48 bg-dot-pattern opacity-15 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Value Proposition & CTAs -->
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage border border-tealbrand/15 text-tealbrand-dark text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-tealbrand animate-pulse"></span>
+            <span>Patna's Trusted Orthodontic & Multi-Specialty Dental Centre</span>
+          </div>
+
+          <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-[2.85rem] text-slate-900 leading-[1.15] tracking-tight">
+            Advanced, Gentle Dental & Orthodontic Care in <span class="text-tealbrand">Patna</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Led by <strong class="text-slate-900 font-semibold">Dr. Abhishek Sinha (HOD PMCH)</strong> with <strong class="text-slate-900 font-semibold">21+ years of clinical expertise</strong>. Delivering world-class braces, painless Root Canal Treatment (RCT), implants, and family dentistry at transparent, affordable charges.
+          </p>
+
+          <!-- Primary CTA Cluster -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#book-appointment" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-tealbrand hover:bg-tealbrand-dark text-white font-semibold text-sm sm:text-base shadow-lg shadow-tealbrand/25 hover:-translate-y-0.5 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              Book Appointment
+            </a>
+
+            <a href="https://wa.me/919431323702?text=Hello%20Doctor%2C%20I%20want%20to%20book%20a%20dental%20consultation." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm sm:text-base shadow-lg shadow-emerald-600/20 hover:-translate-y-0.5 transition-all">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Chat on WhatsApp
+            </a>
+
+            <a href="tel:+919431323702" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white border border-slate-200 hover:border-tealbrand text-slate-800 font-semibold text-sm sm:text-base transition-all">
+              <svg class="w-4 h-4 text-tealbrand" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Call 094313 23702
+            </a>
+          </div>
+
+          <!-- Google Rating Highlight Strip -->
+          <div class="pt-4 flex flex-wrap items-center gap-4 border-t border-slate-200/80">
+            <div class="flex items-center gap-1 text-champagne text-lg">★★★★★</div>
+            <div class="text-sm text-slate-700">
+              <strong class="font-bold text-slate-900">5.0 / 5.0</strong> from <strong class="font-semibold text-tealbrand">147 Verified Patients</strong> — <em>“Very good orthodontic and RCT treatment with affordable charges”</em>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Hero Dental Suite Photo + Live Clinic Card -->
+        <div class="lg:col-span-6 reveal">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-teal-950/15 border-4 border-white bg-sage">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1100&q=80"
+              alt="Modern sterilized dental chair and clinical equipment at Kanchan Dental Clinic"
+              class="w-full h-[360px] sm:h-[430px] object-cover object-center"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22 viewBox=%220 0 800 500%22%3E%3Crect fill=%22%230F5C5C%22 width=%22800%22 height=%22500%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 fill=%22%23ffffff%22 font-family=%22sans-serif%22 font-size=%2224%22 text-anchor=%22middle%22%3EKanchan Dental Clinic • Modern Suite%3C/text%3E%3C/svg%3E'"
+            />
+            <!-- Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-tealbrand-dark/90 via-tealbrand-dark/25 to-transparent"></div>
+
+            <!-- Top Right Live Status Pill -->
+            <div class="absolute top-4 right-4">
+              <span id="live-status-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/95 text-emerald-700 shadow-md backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Open • Closes 19:00
+              </span>
+            </div>
+
+            <!-- Bottom Overlay Info Card -->
+            <div class="absolute bottom-4 inset-x-4 sm:bottom-6 sm:inset-x-6 backdrop-blur-md bg-white/95 rounded-2xl p-4 sm:p-5 shadow-lg border border-white/60">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-tealbrand">Khazanchi Road, Patna</p>
+                  <h2 class="font-heading font-bold text-base sm:text-lg text-slate-900">Dr A K Sinha Memorial Kanchan Dental Clinic</h2>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-sage text-tealbrand-dark font-bold text-xs">21+ Yrs Exp</span>
+              </div>
+              <div class="grid grid-cols-3 gap-2 pt-3 text-center text-xs">
+                <div>
+                  <span class="block font-bold text-slate-900">Mon–Sat</span>
+                  <span class="text-slate-600">11:00–19:00</span>
+                </div>
+                <div class="border-x border-slate-200">
+                  <span class="block font-bold text-slate-900">Sunday</span>
+                  <span class="text-slate-600">11:00–16:00</span>
+                </div>
+                <div>
+                  <span class="block font-bold text-slate-900">Payments</span>
+                  <span class="text-slate-600">GPay & NFC</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor Profile & Clinical Trust Section with Dental Consultation Photo -->
+  <section id="doctor" class="py-16 lg:py-20 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center reveal">
+
+        <!-- Left Visual Credential & Clinical Consultation Photo -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200/80">
+            <img
+              src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80"
+              alt="Dentist examining digital dental X-ray and orthodontic treatment plan"
+              class="w-full h-72 object-cover object-center"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22400%22 viewBox=%220 0 600 400%22%3E%3Crect fill=%22%23E6F0EE%22 width=%22600%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 fill=%22%230F5C5C%22 font-family=%22sans-serif%22 font-size=%2220%22 text-anchor=%22middle%22%3EOrthodontic & Dental Care%3C/text%3E%3C/svg%3E'"
+            />
+            <div class="bg-gradient-to-br from-tealbrand to-tealbrand-dark p-6 sm:p-7 text-white">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-champagne text-xs font-bold tracking-wider uppercase mb-3">
+                Chief Consultant & Specialist
+              </div>
+              <h3 class="font-heading font-extrabold text-2xl leading-snug">
+                Dr. Abhishek Sinha
+              </h3>
+              <p class="text-teal-100 font-semibold text-sm mt-0.5">
+                HOD PMCH • Senior Orthodontist (21+ Years Expertise)
+              </p>
+              <p class="font-hindi text-teal-200/90 text-xs mt-1">
+                डॉ ए के सिन्हा मेमोरियल कंचन डेंटल क्लिनिक
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Narrative & Key Pillars -->
+        <div class="lg:col-span-7 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-tealbrand">Meet Your Specialist</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-slate-900">
+            World-Class Dental Care Tailored to Your Comfort & Budget
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            At <strong>Dr A K Sinha Memorial Kanchan Dental Clinic</strong>, we combine over two decades of senior academic and clinical leadership with modern dental technology. Whether you need orthodontic braces for irregular teeth, a painless root canal treatment, dental implants, or routine preventive care, every procedure is performed with precision and genuine care.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-porcelain border border-slate-100">
+              <div class="w-9 h-9 rounded-lg bg-sage text-tealbrand flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-sm text-slate-900">Affordable & Transparent Charges</h4>
+                <p class="text-xs text-slate-600 mt-1">Praised by patients for honest guidance and accessible orthodontic & RCT fees.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-porcelain border border-slate-100">
+              <div class="w-9 h-9 rounded-lg bg-sage text-tealbrand flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-sm text-slate-900">Advanced Clinical Equipment</h4>
+                <p class="text-xs text-slate-600 mt-1">Modern laser dentistry, digital X-ray diagnostics, and sterilized surgical protocols.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-porcelain border border-slate-100">
+              <div class="w-9 h-9 rounded-lg bg-sage text-tealbrand flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-sm text-slate-900">Gentle & Inclusive Environment</h4>
+                <p class="text-xs text-slate-600 mt-1">Welcoming to children, families, and LGBTQ+ friendly with comfortable amenities.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-porcelain border border-slate-100">
+              <div class="w-9 h-9 rounded-lg bg-sage text-tealbrand flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-sm text-slate-900">Zero-Wait Appointment Slots</h4>
+                <p class="text-xs text-slate-600 mt-1">Pre-scheduled visits ensure dedicated consultation time with Dr. Abhishek Sinha.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatments & Procedures Section with Visual Feature Cards -->
+  <section id="treatments" class="bg-grain py-16 lg:py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+        <span class="text-xs font-bold uppercase tracking-widest text-tealbrand">Comprehensive Dental Services</span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2">
+          Specialized & General Treatments
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          From complex orthodontic alignment and maxillofacial jaw surgeries to painless root canals and cosmetic smile enhancements.
+        </p>
+      </div>
+
+      <!-- Interactive Category Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2.5 mb-10 reveal">
+        <button type="button" onclick="filterServices('all', this)" class="service-tab active px-5 py-2.5 rounded-full text-sm font-semibold bg-tealbrand text-white shadow-sm transition-all">
+          All Treatments (12 Groups)
+        </button>
+        <button type="button" onclick="filterServices('specialized', this)" class="service-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-tealbrand transition-all">
+          Orthodontics, RCT & Surgery
+        </button>
+        <button type="button" onclick="filterServices('cosmetic', this)" class="service-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-tealbrand transition-all">
+          Cosmetic, Preventive & Kids
+        </button>
+      </div>
+
+      <!-- Treatments Grid -->
+      <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Specialized & Surgical (Top 3 Feature Cards with Photos) -->
+        <div data-category="specialized" class="service-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <div class="h-44 overflow-hidden bg-sage relative">
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=700&q=80" alt="Orthodontic braces and clear aligners care" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+            <span class="absolute top-3 left-3 text-[11px] font-bold uppercase tracking-wider text-tealbrand-dark bg-white/95 px-2.5 py-1 rounded-md shadow-sm">Signature Specialty</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-bold text-lg text-slate-900">Orthodontic Treatment & Braces</h3>
+            <p class="text-sm text-slate-600 mt-2">Precision alignment for irregular, crowded, and forward-placed teeth for balanced facial aesthetics and bite.</p>
+          </div>
+        </div>
+
+        <div data-category="specialized" class="service-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <div class="h-44 overflow-hidden bg-sage relative">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Gentle Root Canal Treatment RCT procedure" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+            <span class="absolute top-3 left-3 text-[11px] font-bold uppercase tracking-wider text-tealbrand-dark bg-white/95 px-2.5 py-1 rounded-md shadow-sm">Pain Relief</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-bold text-lg text-slate-900">Root Canal Treatment (RCT)</h3>
+            <p class="text-sm text-slate-600 mt-2">Gentle, infection-free root canal therapy to save natural teeth with minimal discomfort and affordable charges.</p>
+          </div>
+        </div>
+
+        <div data-category="specialized" class="service-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <div class="h-44 overflow-hidden bg-sage relative">
+            <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Dental implants and ceramic crown restoration" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+            <span class="absolute top-3 left-3 text-[11px] font-bold uppercase tracking-wider text-tealbrand-dark bg-white/95 px-2.5 py-1 rounded-md shadow-sm">Permanent Restoration</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-bold text-lg text-slate-900">Dental Implants</h3>
+            <p class="text-sm text-slate-600 mt-2">Biocompatible titanium dental implants designed to look, feel, and function just like natural teeth.</p>
+          </div>
+        </div>
+
+        <!-- Remaining Specialized Cards -->
+        <div data-category="specialized" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-tealbrand bg-sage px-2.5 py-1 rounded-md mb-3">Prosthodontics</span>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Zirconia, Ceramic & Metal-Free Crowns</h3>
+          <p class="text-sm text-slate-600 mt-2">Custom-crafted crowns, bridges, dentures, and artificial prosthodontic restorations for lasting strength.</p>
+        </div>
+
+        <div data-category="specialized" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-tealbrand bg-sage px-2.5 py-1 rounded-md mb-3">Surgical Care</span>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Oral Surgery & Surgical Extractions</h3>
+          <p class="text-sm text-slate-600 mt-2">Safe, sterile removal of impacted wisdom teeth, damaged roots, and minor oral surgical procedures.</p>
+        </div>
+
+        <div data-category="specialized" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-tealbrand bg-sage px-2.5 py-1 rounded-md mb-3">Maxillofacial</span>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Jaw Cysts, Tumours & Fracture Care</h3>
+          <p class="text-sm text-slate-600 mt-2">Expert diagnosis and surgical management of jaw fractures, cysts, and benign oral tumours.</p>
+        </div>
+
+        <!-- Cosmetic, Preventive & General -->
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Teeth Whitening & Cosmetic Dentistry</h3>
+          <p class="text-sm text-slate-600 mt-2">Professional stain removal, cosmetic smile makeovers, dental bonding, and enamel reshaping.</p>
+        </div>
+
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Veneers & Tooth Reshaping</h3>
+          <p class="text-sm text-slate-600 mt-2">Ultra-thin porcelain veneers and conservative contouring to fix chipped, spaced, or discolored teeth.</p>
+        </div>
+
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Laser Dentistry</h3>
+          <p class="text-sm text-slate-600 mt-2">Minimally invasive laser gum treatments and soft-tissue procedures with faster healing.</p>
+        </div>
+
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Teeth Cleaning, Fillings & Sealants</h3>
+          <p class="text-sm text-slate-600 mt-2">Ultrasonic scaling, tooth-colored composite fillings, and protective pit-and-fissure sealants.</p>
+        </div>
+
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Paediatric Dentistry & Mouth Guards</h3>
+          <p class="text-sm text-slate-600 mt-2">Kid-friendly dental check-ups, habit-breaking appliances, and custom protective mouth guards.</p>
+        </div>
+
+        <div data-category="cosmetic" class="service-card bg-white p-6 rounded-2xl border border-slate-200/80 hover:border-tealbrand/40 hover:shadow-xl hover:shadow-teal-950/5 hover:-translate-y-1 transition-all">
+          <h3 class="font-heading font-bold text-lg text-slate-900">Dental X-Ray & Emergency Care</h3>
+          <p class="text-sm text-slate-600 mt-2">On-site diagnostic dental X-rays, routine oral check-ups, and prompt care for acute toothaches.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinical Care & Healthy Smiles Visual Showcase -->
+  <section id="gallery" class="py-16 bg-white border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-tealbrand">Hygiene, Precision & Comfort</span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 mt-2">
+          Inside Modern Dental & Orthodontic Care
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-sage">
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Sterilized surgical instruments" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="font-heading font-bold text-sm">100% Sterile Protocols</p>
+            <p class="text-xs text-slate-200">Autoclaved surgical & dental instruments</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-sage">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Confident healthy smile after orthodontic care" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="font-heading font-bold text-sm">Confident Natural Smiles</p>
+            <p class="text-xs text-slate-200">Orthodontic braces & cosmetic whitening</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-sage">
+          <img src="https://images.unsplash.com/photo-1588776813677-77aaf5595b83?auto=format&fit=crop&w=600&q=80" alt="Digital dental diagnostics and X-ray" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="font-heading font-bold text-sm">Precision Diagnostics</p>
+            <p class="text-xs text-slate-200">In-clinic dental X-ray & treatment planning</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-sage">
+          <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80" alt="Patient-friendly dental consultation room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="font-heading font-bold text-sm">Patient-Friendly Care</p>
+            <p class="text-xs text-slate-200">Gentle consultations for kids & adults</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified Patient Reviews Section -->
+  <section id="reviews" class="py-16 lg:py-20 bg-porcelain border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-tealbrand">Patient Testimonials</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2">
+            Trusted by 147+ Happy Patients
+          </h2>
+        </div>
+        <div class="inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-white border border-champagne/40 shadow-sm">
+          <span class="font-heading font-extrabold text-2xl text-slate-900">5.0</span>
+          <div>
+            <div class="flex text-champagne text-sm">★★★★★</div>
+            <p class="text-xs text-slate-600 font-medium">147 Verified Google Reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <!-- Review 1 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/70 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-champagne text-base">★★★★★</div>
+              <span class="text-xs text-slate-400 font-medium">Google Review</span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed italic">
+              “The doctor is remarkably proficient in their area of practice.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-tealbrand text-white font-heading font-bold text-sm flex items-center justify-center">SK</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-slate-900">Shambhavi Kumari</p>
+              <p class="text-xs text-slate-500">Verified Patient</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/70 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-champagne text-base">★★★★★</div>
+              <span class="text-xs text-slate-400 font-medium">Google Review</span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed italic">
+              “Nice work for orthodontic treatment my teeth were very nicely and gently treated by gentle doctor”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-heading font-bold text-sm flex items-center justify-center">MK</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-slate-900">Madhu Kumari</p>
+              <p class="text-xs text-slate-500">Orthodontic Patient</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/70 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-champagne text-base">★★★★★</div>
+              <span class="text-xs text-slate-400 font-medium">Google Review</span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed italic">
+              “One of the best service provided as I got instant improvement in my tooth problems. Really very good service.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-tealbrand-dark text-white font-heading font-bold text-sm flex items-center justify-center">RK</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-slate-900">Rina Kumari</p>
+              <p class="text-xs text-slate-500">Verified Patient</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Booking Form Section -->
+  <section id="book-appointment" class="bg-grain py-16 lg:py-24 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-tealbrand/15 shadow-2xl shadow-teal-950/10">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <span class="inline-block px-3 py-1 rounded-full bg-sage text-tealbrand text-xs font-bold uppercase tracking-wider mb-2">
+            Appointments Recommended
+          </span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900">
+            Book Your Dental Visit
+          </h2>
+          <p class="text-slate-600 text-sm mt-2">
+            Fill in your preferred date and time below. Your booking request opens directly on WhatsApp for instant clinic confirmation.
+          </p>
+        </div>
+
+        <form id="appointmentForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="patientName" class="block text-sm font-semibold text-slate-800 mb-1.5">Your Full Name *</label>
+              <input type="text" id="patientName" required placeholder="e.g., Rahul Kumar"
+                class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all" />
+            </div>
+
+            <div>
+              <label for="patientPhone" class="block text-sm font-semibold text-slate-800 mb-1.5">Phone / WhatsApp Number *</label>
+              <input type="tel" id="patientPhone" required placeholder="e.g., 98350 XXXXX"
+                class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-5">
+            <div>
+              <label for="treatmentType" class="block text-sm font-semibold text-slate-800 mb-1.5">Treatment Needed</label>
+              <select id="treatmentType"
+                class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all">
+                <option value="General Check-up">General Check-up</option>
+                <option value="Orthodontic / Braces">Orthodontic / Braces</option>
+                <option value="Root Canal Treatment (RCT)">Root Canal Treatment (RCT)</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Crown / Veneers / Bridges">Crown / Veneers / Bridges</option>
+                <option value="Teeth Cleaning / Whitening">Teeth Cleaning / Whitening</option>
+                <option value="Oral Surgery / Extraction">Oral Surgery / Extraction</option>
+                <option value="Other Dental Concern">Other Dental Concern</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="bookingDate" class="block text-sm font-semibold text-slate-800 mb-1.5">Preferred Date *</label>
+              <input type="date" id="bookingDate" required
+                class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all" />
+            </div>
+
+            <div>
+              <label for="bookingTime" class="block text-sm font-semibold text-slate-800 mb-1.5">Preferred Time / Hours *</label>
+              <select id="bookingTime" required
+                class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all">
+                <option value="11:00 AM - 01:00 PM (Morning)">11:00 AM – 01:00 PM (Morning)</option>
+                <option value="01:00 PM - 04:00 PM (Afternoon)">01:00 PM – 04:00 PM (Afternoon)</option>
+                <option value="04:00 PM - 07:00 PM (Evening - Mon to Sat)">04:00 PM – 07:00 PM (Mon–Sat)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="extraDetails" class="block text-sm font-semibold text-slate-800 mb-1.5">
+              Extra Details or Symptoms <span class="text-slate-400 font-normal">(Optional)</span>
+            </label>
+            <textarea id="extraDetails" rows="3" placeholder="Briefly describe tooth pain, braces inquiry, or preferred timing..."
+              class="w-full px-4 py-3 rounded-xl bg-porcelain border border-slate-200 focus:border-tealbrand focus:ring-2 focus:ring-tealbrand/20 outline-none text-sm transition-all"></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center gap-3.5">
+            <button type="submit" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-emerald-600/20 transition-all cursor-pointer">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Confirm via WhatsApp
+            </button>
+
+            <a href="tel:+919431323702" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-tealbrand hover:bg-tealbrand-dark text-white font-semibold text-base transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Or Call Directly
+            </a>
+          </div>
+
+          <p id="formToast" class="hidden text-center text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl py-2.5 px-4">
+            Redirecting to WhatsApp with your appointment details...
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours, Amenities & Location Map Section -->
+  <section id="hours-location" class="py-16 lg:py-20 bg-white border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start reveal">
+
+        <!-- Left Column: Hours & Clinic Features -->
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-tealbrand">Visit Our Clinic</span>
+            <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">
+              Timings, Facilities & Address
+            </h2>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-porcelain border border-slate-200/80 space-y-3">
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-tealbrand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <div>
+                <p class="font-semibold text-slate-900 text-sm sm:text-base">Khazanchi Rd, Lalbagh, Patna, Bihar 800004</p>
+                <p class="text-xs text-slate-500 mt-0.5">Google Plus Code: <span class="font-mono font-semibold text-slate-700">J597+96 Patna, Bihar</span></p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3 pt-1">
+              <svg class="w-5 h-5 text-tealbrand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+919431323702" class="font-bold text-tealbrand hover:underline text-base">094313 23702</a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 overflow-hidden">
+            <div class="bg-sage/70 px-5 py-3 flex items-center justify-between">
+              <span class="font-heading font-bold text-sm text-tealbrand-dark">Weekly Clinic Hours</span>
+              <span class="text-xs font-semibold text-tealbrand">IST (Patna)</span>
+            </div>
+            <div class="divide-y divide-slate-100 text-sm bg-white">
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Monday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Tuesday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Wednesday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Thursday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Friday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5"><span class="font-medium text-slate-700">Saturday</span><span class="font-semibold text-slate-900">11:00 – 19:00</span></div>
+              <div class="flex justify-between px-5 py-2.5 bg-amber-50/50"><span class="font-medium text-slate-700">Sunday</span><span class="font-semibold text-amber-800">11:00 – 16:00</span></div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-heading font-bold text-sm text-slate-900 mb-3">Clinic Amenities & Patient Information</h3>
+            <div class="flex flex-wrap gap-2 text-xs font-medium">
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ On-Site Services</span>
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ Appointment Recommended</span>
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ Google Pay & NFC Payments</span>
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ On-Site & Paid Street Parking</span>
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ LGBTQ+ Friendly</span>
+              <span class="px-3 py-1.5 rounded-lg bg-sage text-tealbrand-dark">✓ Gender-Neutral Restroom</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-3">
+              * Note: Clinic entrance & seating are not wheelchair-accessible; please call <a href="tel:+919431323702" class="text-tealbrand underline">094313 23702</a> ahead if you require entry assistance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Google Map Embed -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg h-[380px] sm:h-[440px] bg-slate-100">
+            <iframe
+              title="Dr A K Sinha Memorial Kanchan Dental Clinic Map"
+              src="https://www.google.com/maps?q=Dr+A+k+Sinha+Memorial+Kanchan+Dental+Clinic+Khazanchi+Road+Lalbagh+Patna+Bihar+800004&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Dr+A+k+Sinha+Memorial+Kanchan+Dental+Clinic+Khazanchi+Road+Patna+800004" target="_blank" rel="noopener"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-porcelain hover:bg-sage border border-tealbrand/25 text-tealbrand-dark font-semibold text-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Open Directions in Google Maps
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-tealbrand-dark text-teal-100 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <h3 class="font-heading font-bold text-xl text-white">
+            Dr A K Sinha Memorial Kanchan Dental Clinic
+          </h3>
+          <p class="font-hindi text-sm text-champagne mt-1">डॉ ए के सिन्हा मेमोरियल कंचन डेंटल क्लिनिक • खजांची रोड, पटना</p>
+          <p class="text-sm text-teal-200/80 mt-2">Dr. Abhishek Sinha (HOD PMCH) — Orthodontist & Dental Surgeon (21+ Years Experience)</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="tel:+919431323702" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition-all">
+            Call: 094313 23702
+          </a>
+          <a href="https://wa.me/919431323702" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-all">
+            WhatsApp Clinic
+          </a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-teal-200/70">
+        <p>© 2026 Dr A K Sinha Memorial Kanchan Dental Clinic. All rights reserved.</p>
+        <p>Khazanchi Rd, Lalbagh, Patna, Bihar 800004 (J597+96)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Call & WhatsApp Action Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 backdrop-blur-md bg-white/95 border-t border-slate-200 p-2.5 shadow-2xl">
+    <div class="grid grid-cols-2 gap-2.5">
+      <a href="tel:+919431323702" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-tealbrand text-white font-bold text-sm shadow-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        Call Now
+      </a>
+      <a href="https://wa.me/919431323702?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm shadow-sm">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        WhatsApp Book
+      </a>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    const dateInput = document.getElementById('bookingDate');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      dateInput.value = today;
+    }
+
+    function updateLiveStatus() {
+      const badge = document.getElementById('live-status-badge');
+      if (!badge) return;
+      const now = new Date();
+      const istTime = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
+      const day = istTime.getDay();
+      const hour = istTime.getHours();
+      const closeHour = day === 0 ? 16 : 19;
+
+      if (hour >= 11 && hour < closeHour) {
+        badge.className = 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/95 text-emerald-700 shadow-md backdrop-blur-sm';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>Open Now • Closes ${closeHour}:00`;
+      } else {
+        badge.className = 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/95 text-amber-800 shadow-md backdrop-blur-sm';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span>Closed • Opens 11:00 AM`;
+      }
+    }
+    updateLiveStatus();
+
+    function filterServices(category, btn) {
+      document.querySelectorAll('.service-tab').forEach(tab => {
+        tab.classList.remove('bg-tealbrand', 'text-white', 'shadow-sm');
+        tab.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      btn.classList.add('bg-tealbrand', 'text-white', 'shadow-sm');
+      btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+      document.querySelectorAll('.service-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    document.getElementById('appointmentForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const treatment = document.getElementById('treatmentType').value;
+      const date = document.getElementById('bookingDate').value;
+      const time = document.getElementById('bookingTime').value;
+      const details = document.getElementById('extraDetails').value.trim();
+
+      let message = `*New Appointment Request — Kanchan Dental Clinic*\n\n`;
+      message += `• *Patient Name:* ${name}\n`;
+      message += `• *Phone:* ${phone}\n`;
+      message += `• *Treatment:* ${treatment}\n`;
+      message += `• *Preferred Date:* ${date}\n`;
+      message += `• *Preferred Hours:* ${time}\n`;
+      if (details) {
+        message += `• *Extra Details:* ${details}\n`;
+      }
+
+      const toast = document.getElementById('formToast');
+      toast.classList.remove('hidden');
+
+      const waUrl = `https://wa.me/919431323702?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
